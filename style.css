@@ -1,0 +1,30 @@
+
+.local-img{
+    height: 400px;
+    object-fit: cover;
+}
+.fon{
+    font-family: sans-serif;
+    padding-top: 20px;
+    font-size: 30px;
+    padding-left: 650px;
+}
+.font2{
+    font-family: sans-serif;
+    padding-top: 20px;
+    font-size: 30px;
+    padding-left: 650px;
+}
+.row{
+    padding-top: 50px;
+    padding-left: 100px;
+    padding-right: 100px;
+    gap: 190px;
+   
+}
+.polar{
+    font-family: sans-serif;
+    padding-top: 20px;
+    font-size: 30px;
+    padding-left: 30px;
+}

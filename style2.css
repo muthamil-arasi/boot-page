@@ -1,0 +1,15 @@
+.local-img{
+    height: 350px;
+    object-fit: cover;
+}
+.navbar {
+    background-color: #9b71ea !important; /* orange */
+  }.font{
+    font-family: sans-serif;
+    padding-top: 20px;
+    font-size: 30px;
+    padding-left: 650px;}
+    .navbar-brand{
+    padding-right: 1000px;
+    padding-bottom: 150px;
+}
